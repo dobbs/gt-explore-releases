@@ -8,6 +8,152 @@
 				"__type" : "textSnippet",
 				"children" : {
 					"__type" : "snippets",
+					"items" : [
+						{
+							"__type" : "textSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-11-29T08:26:46.487465-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-11-29T09:40:33.873582-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "9kiC80fcRR21QPGcpYOSdw=="
+							},
+							"paragraphStyle" : {
+								"__type" : "textStyle"
+							},
+							"string" : "This is a cool find. There's already an implementation of {{gtClass:GhRelease}}. I think I need to learn how to create extensions. Here is a previous example: {{gtMethod:GtHome>>#gtWikiBridgeSection}} ."
+						},
+						{
+							"__type" : "textSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-11-29T09:28:58.65875-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-11-29T09:29:53.242923-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "SUXXqAbiTCamaTNqrL2Cfw=="
+							},
+							"paragraphStyle" : {
+								"__type" : "textStyle"
+							},
+							"string" : "45m Diversion to re-watch [Moldable Development at Lifeware](https://www.youtube.com/watch?v=DB5ZOGpkL9k)."
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-11-29T09:42:33.266999-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-11-29T09:52:05.338499-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "q40FZE76QuuPyAKAl1a57A=="
+							},
+							"code" : "|json|\rjson := ZnClient new get: 'https://api.github.com/repos/feenkcom/gtoolkit/releases'.\rGhReleases new rawData: (STONJSON fromString: json)."
+						}
+					]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-11-29T08:19:12.20997-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-11-29T15:35:01.931756-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "Y9rrXoYBTt+60+sO+i7aQQ=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "**Charter Sun Nov 29** @ 8:20am\nTarget: Start with a {{gtClass:FileReference}} of the releases folder\nResources: 1h timebox\nInformation: Attempt to annotate the list of releases from GitHub to indicate which ones are installed.\n\n**Outcome Sun Nov 29** @ 10:00am\nSuccess! I implemented a view of the installed versions and annotated the view what is available.\nSee {{gtMethod:GhReleases>>#gtReleasesFor:}}.\nSee {{gtMethod:GhReleases>>#gtInstalledFor:}}.\n\nBonus: I learned how to mold them as extensions."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
 					"items" : [ ]
 				},
 				"createEmail" : {
@@ -29,7 +175,7 @@
 					"__type" : "time",
 					"time" : {
 						"__type" : "dateAndTime",
-						"dateAndTimeString" : "2026-11-29T08:14:24.874229-07:00"
+						"dateAndTimeString" : "2026-11-29T08:19:05.990989-07:00"
 					}
 				},
 				"uid" : {
@@ -39,7 +185,7 @@
 				"paragraphStyle" : {
 					"__type" : "textStyle"
 				},
-				"string" : "**Charter Sun Nov 29**\nTarget: Start with {{gtClass:GhOrganization}}\nResources: 2h timebox\nInformation: find a way to view the releases of gtoolkit available in github\n\n**Outcome Sun Nov 29**\nSuccessfully reproduced a snippet from the implementation of {{gtClass:GhRepo }} and {{gtClass:GhReleases}}."
+				"string" : "**Charter Sun Nov 29** @ 7:15am\nTarget: Start with {{gtClass:GhOrganization}}\nResources: 1h timebox\nInformation: find a way to view the releases of gtoolkit available in github\n\n**Outcome Sun Nov 29** @ 8:15am\nSuccessfully reproduced a snippet from the implementation of {{gtClass:GhRepo }} and {{gtClass:GhReleases}}."
 			},
 			{
 				"__type" : "pharoSnippet",
@@ -179,6 +325,40 @@
 					"uidString" : "L7p9REkiS52IWzLKp4b8cg=="
 				},
 				"code" : "|json|\rjson := ZnClient new get: 'https://api.github.com/repos/feenkcom/gtoolkit'.\rGhRepo new rawData: (STONJSON fromString: json)"
+			},
+			{
+				"__type" : "pharoSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-11-29T09:44:06.803806-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-11-29T09:44:17.319372-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "taZwG1ZOTR+6IDBjle1MSw=="
+				},
+				"code" : "|json|\rjson := ZnClient new get: 'https://api.github.com/repos/feenkcom/gtoolkit/releases'.\rGhReleases new rawData: (STONJSON fromString: json).\r"
 			}
 		]
 	},
