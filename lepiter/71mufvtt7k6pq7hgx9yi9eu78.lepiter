@@ -23,6 +23,149 @@
 								"__type" : "time",
 								"time" : {
 									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-11-29T15:43:46.347824-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-11-29T16:19:41.800999-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "v4qwdau+RqegscuBwBioMQ=="
+							},
+							"paragraphStyle" : {
+								"__type" : "textStyle"
+							},
+							"string" : "How do I forward a view? I learned this in the **Adding a forwarding contextual view** section on {{gtPage:Molding CSV data — modeling domain objects|db=2j9m7db2i4oz116bexd7wbdxo}}. \n\nCreate an example from the raw list of GhReleases.\nCreate domain objects (specializations of {{gtClass:GhReleases}}, {{gtClass:GhRelease}}, and {{gtClass:FileReference}}).\nCreate views (repurpose the code from our previous exploration)"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-11-29T16:19:51.995032-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-11-29T16:40:55.458273-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "6zOy2TlXSyyreKBS3H8NDQ=="
+							},
+							"code" : "ExploreReleasesExamples new\tavailableReleases"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-11-29T16:41:10.007516-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-11-29T16:41:35.960589-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "cJL61BsdTma+vwTuSzhsaQ=="
+							},
+							"code" : "ExploreReleasesExamples\tnew\tinstalledReleases"
+						}
+					]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-11-29T15:39:39.687683-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-11-29T17:33:43.735984-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "lUbQES14Qd+oqA3JoqtzPQ=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "**Outcome Sun Nov 29** @ 4:50pm\nDidn't get very far. I got stuck ruminating about the right names for things and hesitating with reproducing steps from the Molding CSV data example. There's also a sense of feeling like I might be starting a new thing instead of refactoring to improve the old thing. Refactoring often feels that way... the mess gets bigger before things condense into a new shape.\n\nThat said, I did also just listen to a recent talk by Kent Beck in which he described learning from Ward that the important thing is learning, not the code you wrote to do the learning. Sometimes the code comes together more smoothly after a good night's sleep.\n\n**Charter Sun Nov 29** @ 3:50pm\nTarget:  {{gtMethod:GhReleases>>#gtReleasesFor:}} and  {{gtMethod:GhReleases>>#gtInstalledFor:}}.\nResources: 1h timebox\nInformation: Refactor into a GtExpReleasesAnalyzer\n\nThe name \"Analizer\" is inspired by an example in Tudor's talk at CraftHub."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [
+						{
+							"__type" : "textSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
 									"dateAndTimeString" : "2026-11-29T08:26:46.487465-07:00"
 								}
 							},
