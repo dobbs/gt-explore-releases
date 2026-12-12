@@ -10,6 +10,296 @@
 					"__type" : "snippets",
 					"items" : [
 						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-11T13:16:58.287485-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-11T21:59:32.890437-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "5md118XZRvKX45OOwYzNcA=="
+							},
+							"code" : "| release asset zipurl shaurl checksum downloads zipLocation verify|\rrelease := ExploreReleasesExamples new availableReleases first.\rasset := (release assets\r\t\tselect: [ :it | (it at: 'name') includesSubstring: 'MacOS-aarch64' ]) first.\rzipurl := asset at: 'browser_download_url'.\rshaurl := zipurl , '.sha256'.\rchecksum := ZnUTF8Encoder new\r\t\tdecodeBytes: (ZnClient new\r\t\t\t\tmaximumLineLength: 8192;\r\t\t\t\turl: shaurl;\r\t\t\t\tget;\r\t\t\t\tentity).\rdownloads := FileLocator home / 'workspace/gt/downloads'.\rzipLocation := downloads / (asset at: 'name').\rzipLocation exists\r\tifFalse: [ZnClient\tnew\r\t\t\tmaximumLineLength: 8192;\r\t\t\turl: zipurl;\r\t\t\tdownloadTo: downloads].\r\rverify := (GtExternalProcessBuilder new\r  command: 'shasum';\r\targs: (\r\t  #('-a' '256') asOrderedCollection\r\t\taddLast: (zipLocation pathString);\r\t\tyourself);\r\toutput) stdoutString.\rverify includesSubstring: checksum"
+						}
+					]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-11T09:53:05.554778-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-11T13:55:29.890638-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "qNrbOzzwTkWzn93dlKtLvg=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "**Fri Dec 11** @ 10am\nI'm not having fun with this problem of creating my own GT installer. The effort to make it multi-platform has lost interest for me. But I feel bad somehow for hard coding the narrow part I care about. Why the perfectionism? I want to avoid being selfish.\n\nHmmm... maybe I build a download and install thing to attach to all the zip files and leave the platform detection to the reader.\n\nLearned how to change limits in Zinc HTTP options: <https://blog.stfx.eu/2025-09-10-common-zinc-settings.html>\n\n"
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-11T06:34:19.448444-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-11T13:17:43.098801-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "KWsFB4kOSNej6dp9D8pL6w=="
+							},
+							"code" : "ExploreReleasesExamples new\tavailableReleases\tfirst"
+						},
+						{
+							"__type" : "textSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-11T09:26:23.359097-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-11T09:52:19.134605-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "UtiTBRW+QIa4PmCVByJTgQ=="
+							},
+							"paragraphStyle" : {
+								"__type" : "textStyle"
+							},
+							"string" : "@ 9:30am\nI got some ideas looking at the GToolkitLauncher, but on closer inspection they don't help with the specific problem I'm trying to solve."
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-11T09:27:43.578504-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-11T09:34:03.341525-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "7aGUr1kRRDyVLzT2ln0doA=="
+							},
+							"code" : "OSPlatform\tcurrent\tfamily"
+						}
+					]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-11T06:29:11.808102-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-11T06:35:33.586598-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "cU+mKp5WTxCBY49tb/DdTw=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "**Fri Dec 11** @ 6am\nExtended GhRelease to add a view of the Assets in the release: {{gtMethod:GhRelease>>#gtAssetsFor:}}.\n\nInspect the available releases with the following snippet. Then double-click one of the releases to inspect that release. You should see an Assets view in that inspector which lists the names of the assets."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [
+						{
+							"__type" : "textSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-08T17:04:29.284414-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-08T17:10:42.983235-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "rdAEo6FsQjKdr2ctF6ktxg=="
+							},
+							"paragraphStyle" : {
+								"__type" : "textStyle"
+							},
+							"string" : "The view {{gtMethod:GhReleases>>#gtInstalledFor:}} lists a hard coded path.\nThe view {{gtMethod:GhReleases>>#gtReleasesFor:}} uses `item isInstalled`.\nThe method {{gtMethod:GhRelease>>#isInstalled}} was added to look in the hard coded location for a folder named the same as {{gtMethod:GhRelease>>#tagName}}.\n\nThere's unfinished work on a `<gtView>` here: {{gtMethod:GhRelease>>#gtInstalledFor:}}."
+						}
+					]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-08T16:34:10.615206-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-08T17:18:25.998826-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "DSXq5XkqRgio0LxSoPIzlg=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "**Outcome Tue Dec 8** @ 5:15pm\nNext charter should build a new object that has a list of available releases and a list of installed releases.\n\nI want an action that installs a release that is available on github. This will need to begin with hard coded architecture for the local environment.\n\nI would like to put the hard-coded paths into a concrete example instead of putting them into the extensions.\n\n**Charter Tue Dec 8** @ 4:30pm\nTarget: start with these methods:\n   {{gtMethod:GhReleases>>#gtReleasesFor:}} and {{gtMethod:ExploreReleasesExamples>>#availableReleases}}\nResources: 1h timebox\nInformation: Refresh memory about the extensions I added to GT's github objects and classes."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [
+						{
 							"__type" : "textSnippet",
 							"children" : {
 								"__type" : "snippets",
