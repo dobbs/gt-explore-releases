@@ -23,6 +23,187 @@
 								"__type" : "time",
 								"time" : {
 									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-12T16:13:22.910626-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-12T16:13:40.41742-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "Ux9RuKW2SKq2hqaKVsPz/w=="
+							},
+							"code" : "| json releases |\rjson := ZnClient new get: 'https://api.github.com/repos/feenkcom/gtoolkit/releases'.\rreleases := GhReleases new rawData: (STONJSON fromString: json).\r"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-12T16:14:36.398292-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-12T16:18:11.587136-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "3CFSe7L+TAKC/0Nsay7JPg=="
+							},
+							"code" : "| json assets |\rjson := ZnClient new get: 'https://api.github.com/repos/feenkcom/gtoolkit/releases/479901908/assets'. \"v1.1.741\"\rassets := GhAssets new rawData: (STONJSON fromString: json)."
+						}
+					]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-12T16:03:47.340863-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-12T16:28:46.857207-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "HvKdTveyR9iQn4EKh2QlqQ=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "**Charter Sat Dec 12** @ 4pm\nTarget: snippet below to download and verify a zip file from GT's GitHub repo\nResources: 1hr timebox\nInformation: verify the theory that we can pull the sha256 from the JSON metadata for the asset \n\nSee {{gtClass:GhAssets}}.\nSee {{gtClass:GhAsset}}.\n"
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [
+						{
+							"__type" : "textSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-12T10:50:28.990576-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-12T10:59:57.970393-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "qObGRNptTVuFQP+cWlTVJw=="
+							},
+							"paragraphStyle" : {
+								"__type" : "textStyle"
+							},
+							"string" : "See extensions added to {{gtClass:GhRelease}}.\nSee {{gtClass:GhAsset}}.\nMaybe I don't have to work as hard. There should be a key with the sha256 digest in the zip assets metadata. See <https://docs.github.com/en/rest/releases/assets?apiVersion=2026-03-10>.\n"
+						}
+					]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-12T08:56:31.802837-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-12T16:03:35.938646-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "VYuk0WAtQhWJujIkh7w0tg=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "**Outcome Sat Dec 12** @ 11am\nLearned a thing about the GitHub Asset API but didn't get the zip expanded.\n\n**Charter Sat Dec 12** @ 10:45am\nTarget: the growing script to download and verify a zip file from GT's github\nResources: 15m timebox\nInformation: Can I get the zip expanded in the right place in 15 min or less? Can I build an action into the GhReleases context?"
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
 									"dateAndTimeString" : "2026-12-11T13:16:58.287485-07:00"
 								}
 							},
@@ -34,14 +215,14 @@
 								"__type" : "time",
 								"time" : {
 									"__type" : "dateAndTime",
-									"dateAndTimeString" : "2026-12-11T21:59:16.42878-07:00"
+									"dateAndTimeString" : "2026-12-11T22:11:38.031674-07:00"
 								}
 							},
 							"uid" : {
 								"__type" : "uid",
 								"uidString" : "5md118XZRvKX45OOwYzNcA=="
 							},
-							"code" : "| release asset zipurl shaurl checksum downloads zipLocation verify|\rrelease := ExploreReleasesExamples new availableReleases first.\rasset := (release assets\r\t\tselect: [ :it | (it at: 'name') includesSubstring: 'MacOS-aarch64' ]) first.\rzipurl := asset at: 'browser_download_url'.\rshaurl := zipurl , '.sha256'.\rchecksum := ZnUTF8Encoder new\r\t\tdecodeBytes: (ZnClient new\r\t\t\t\tmaximumLineLength: 8192;\r\t\t\t\turl: shaurl;\r\t\t\t\tget;\r\t\t\t\tentity).\rdownloads := FileLocator home / 'workspace/gt/downloads'.\rzipLocation := downloads / (asset at: 'name').\rzipLocation exists\r\tifFalse: [ZnClient\tnew\r\t\t\tmaximumLineLength: 8192;\r\t\t\turl: zipurl;\r\t\t\tdownloadTo: downloads].\r\rverify := (GtExternalProcessBuilder new\r  command: 'shasum';\r\targs: (\r\t  #('-a' '256') asOrderedCollection\r\t\taddLast: (zipLocation pathString);\r\t\tyourself);\r\toutput) stdoutString.\rverify "
+							"code" : "| release asset zipurl shaurl checksum downloads zipLocation verify|\rrelease := ExploreReleasesExamples new availableReleases first.\rasset := (release assets\r\t\tselect: [ :it | (it at: 'name') includesSubstring: 'MacOS-aarch64' ]) first.\rzipurl := asset at: 'browser_download_url'.\rshaurl := zipurl , '.sha256'.\r\r\"Is there a nicer idiom to give ZnClient a UTF8 decoder?\"\rchecksum := ZnUTF8Encoder new\r\t\tdecodeBytes: (ZnClient new\r\t\t\t\tmaximumLineLength: 8192; \"TODO: maybe reduce max  4096 < max < 8192\"\r\t\t\t\turl: shaurl;\r\t\t\t\tget;\r\t\t\t\tentity).\r\rdownloads := FileLocator home / 'workspace/gt/downloads'.\rzipLocation := downloads / (asset at: 'name').\rzipLocation exists\r\tifFalse: [ZnClient\tnew\r\t\t\tmaximumLineLength: 8192; \"TODO: maybe reduce max  4096 < max < 8192\"\r\t\t\turl: zipurl;\r\t\t\tdownloadTo: downloads].\r\rverify := (GtExternalProcessBuilder new\r  command: 'shasum';\r  \"Is there a nicer idom to construct these three arguments for shasum?\"\r\targs: (\r\t  #('-a' '256') asOrderedCollection\r\t\taddLast: (zipLocation pathString);\r\t\tyourself);\r\toutput) stdoutString.\rverify includesSubstring: checksum\r\r\"Continue here to report error if they don't match and extract the archive if they do.\""
 						}
 					]
 				},
@@ -64,7 +245,7 @@
 					"__type" : "time",
 					"time" : {
 						"__type" : "dateAndTime",
-						"dateAndTimeString" : "2026-12-11T13:55:29.890638-07:00"
+						"dateAndTimeString" : "2026-12-12T09:46:04.976496-07:00"
 					}
 				},
 				"uid" : {
@@ -74,7 +255,7 @@
 				"paragraphStyle" : {
 					"__type" : "textStyle"
 				},
-				"string" : "**Fri Dec 11** @ 10am\nI'm not having fun with this problem of creating my own GT installer. The effort to make it multi-platform has lost interest for me. But I feel bad somehow for hard coding the narrow part I care about. Why the perfectionism? I want to avoid being selfish.\n\nHmmm... maybe I build a download and install thing to attach to all the zip files and leave the platform detection to the reader.\n\nLearned how to change limits in Zinc HTTP options: <https://blog.stfx.eu/2025-09-10-common-zinc-settings.html>\n\n"
+				"string" : "**Outcome Sat Dec 12** @ 9am\nArrived at a small bit of code to 1) download two artifacts from GitHub, the zip archive and it's related sha256 checksum, 2) compute the checksum from the downloaded zip archive and verify it against the one published in the second artifact.\n\nPleased with that progress, though I had hoped to accomplish that much more quickly. At first glance, the outcome of working code for a small tool does not feel like it was worth the effort.\n\nThe journey through the day was full of frustration and my familiar stuborn responses. It is quite familiar to feel like \"this should be easier\" even as the evidence that it is not easy challenges my beliefs in my own expertise. I can \"muscle\" my way through those moments, but it is hard to say I enjoy that part. On the other hand, having arrived at something that does work, the feeling of having done the hard work is internally satisfying.\n\nBut the real value is not in the outcome of working code. There is a feeling, and memories of having waded through a thousand tiny decisions or learned a thousand tiny insights in order to produce this mundane bit of code.\n\nHere I try to name some of those thousand things.\n\nI believe the Zinc HTTP library will be worthy of further study. One frustration I encountered was the \"line too long\" error message. It took a long while to work out what was producing the error and how to fix it. And this felt like a stupid obsticle leading to a long diversion from my goal. Small learning fruits I collected along the way include successful use of the smalltalk debugger. I was able to rummage through the values in the stack to discover that the line that was too long was an HTTP header... Content-Security-Policy to be specific. But this makes a certain kind of sense. The default limit for line length is almost certainly an old decision and the security landscape at GitHub has changed dramatically in recent years. Despite my frustration, I think it a virtue that the library includes limits like this. It is evidence of the code having been tested and improved by other production challenges. I feel more confident to invest my time in developing fluency in the use of a library where I can feel that the programmers before me have been thoughtful in developing this tool. You have to have a certain amount of experience with weird stuff breaking in production to choose to put in this kind of limit into a library. I respect that kind of expertise. What's more, when I arrived at the approach to locally increase this limit, I was struck by how cleanly it fit with the rest of the Zinc API. So the production experience is matched by thoughtful investment in the readability of the resulting code.\n\nI feel similarly interested to continue studying the way the GT community constructed their demo of molding tools around the GitHub API. In fact, there's a related bit of respect for the GitHub engineers who designed the underlying REST APIs. I have worked with other opinionated engineers who I think would approve of the API design of github. And perhaps the cleanly factored moldable tools inside GT are influenced in their own expression by the consistency in the GitHub APIs. The artifacts bear some evidence of skilled hands at work in their creation.\n\nI was irritated at the need to figure out how to decode a byte array into a string so that I could work with the checksum. I think this lands in an edge case on the GitHub side. I believe it might have encoded heuristics to guess from the file suffix what mime type to send in the HTTP headers and the suffix `.sha256` is outside of those heuristics. Or it could be on the client side of these requests that Zinc includes similar heuristics to choose a decoder and doesn't know enough from the headers. However, the silver lining amid this irritating diversion is that I found DuckDuckGo to be as effective as Google used to be for my approach to guessing the right terms to search for and discriminating the right links in the search results to explore to find my way to authoritative voices that ring true for my problems. In this part of the jouney I have learned one more programmer who seems to know these tools and where they post their code and how they are connected to the GT community. I believe there may be cleaner idioms for me to learn for this kind of decoding. And regardless, I know it will be valuable to be developing a mental model of technical leaders in the community.\n\nSome of my obstacles are almost certainly the effect of my current lack of fluency in smalltalk idioms. I don't know the APIs and the basic data structures. And so I produce some code that looks a bit ugly compared to the examples I have been browsing... I think of this as analagous to broken English. I am reminded that Larry Wall, a linguist, thought it a virtue of perl that people could make things work in a pidgen of perl while others could write eloquent code in perl. Those were evidence of good human language.\n\n**Unchartered Fri Dec 11** @ 10am\nI'm not having fun with this problem of creating my own GT installer. The effort to make it multi-platform has lost interest for me. But I feel bad somehow for hard coding the narrow part I care about. Why the perfectionism? I want to avoid being selfish.\n\nHmmm... maybe I build a download and install thing to attach to all the zip files and leave the platform detection to the reader.\n\nLearned how to change limits in Zinc HTTP options: <https://blog.stfx.eu/2025-09-10-common-zinc-settings.html>\n\n"
 			},
 			{
 				"__type" : "textSnippet",
@@ -814,12 +995,12 @@
 		"__type" : "time",
 		"time" : {
 			"__type" : "dateAndTime",
-			"dateAndTimeString" : "2026-11-29T07:22:47.585878-07:00"
+			"dateAndTimeString" : "2026-12-12T10:47:38.175348-07:00"
 		}
 	},
 	"pageType" : {
 		"__type" : "namedPage",
-		"title" : "Explore GT Releases"
+		"title" : "Explore GT's demo of GtReleases"
 	},
 	"uid" : {
 		"__type" : "uuid",

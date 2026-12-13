@@ -2,8 +2,7 @@ Extension { #name : 'GhRelease' }
 
 { #category : '*GtExploreReleases' }
 GhRelease >> assets [
-	^ ((self rawData at: 'assets') groupsOf: 2)
-		collect: [ :pair | pair at: 1]
+	^ GhAssets new rawData: (self rawData at: 'assets')
 ]
 
 { #category : '*GtExploreReleases' }
@@ -12,7 +11,7 @@ GhRelease >> gtAssetsFor: aView [
 	^ aView columnedList
 		title: 'Assets';
 		items: [ self assets];
-		column: 'Name' text: [:dict| dict at: 'name']
+		column: 'Name' text: #name
 		
 ]
 
