@@ -98,7 +98,7 @@
 					"__type" : "time",
 					"time" : {
 						"__type" : "dateAndTime",
-						"dateAndTimeString" : "2026-12-12T16:28:46.857207-07:00"
+						"dateAndTimeString" : "2026-12-12T18:20:38.475871-07:00"
 					}
 				},
 				"uid" : {
@@ -108,7 +108,7 @@
 				"paragraphStyle" : {
 					"__type" : "textStyle"
 				},
-				"string" : "**Charter Sat Dec 12** @ 4pm\nTarget: snippet below to download and verify a zip file from GT's GitHub repo\nResources: 1hr timebox\nInformation: verify the theory that we can pull the sha256 from the JSON metadata for the asset \n\nSee {{gtClass:GhAssets}}.\nSee {{gtClass:GhAsset}}.\n"
+				"string" : "**Outcome Sat Dec 12** @ \n\n**Charter Sat Dec 12** @ 4pm\nTarget: snippet below to download and verify a zip file from GT's GitHub repo\nResources: 1hr timebox\nInformation: verify the theory that we can pull the sha256 from the JSON metadata for the asset \n\nSee {{gtClass:GhAssets}}.\nSee {{gtClass:GhAsset}}.\n{{gtClass:GhRelease}}.\n"
 			},
 			{
 				"__type" : "textSnippet",
