@@ -19,3 +19,14 @@ ExploreReleasesExamples >> installedReleases [
 				gtChildren reversed
 					reject: [:filename | (filename basename at: 1) = $.]
 ]
+
+{ #category : 'accessing' }
+ExploreReleasesExamples >> latestAssets [
+	^ self availableReleases first assets
+]
+
+{ #category : 'accessing' }
+ExploreReleasesExamples >> latestDownloadForAppleSilicon [
+	^ self latestAssets
+		select: [ :its | (its name includesSubstring: 'MacOS-aarch64') & (its name endsWith: '.zip') ]
+]
