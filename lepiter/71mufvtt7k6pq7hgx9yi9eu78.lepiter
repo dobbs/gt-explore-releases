@@ -1067,12 +1067,12 @@
 		"__type" : "time",
 		"time" : {
 			"__type" : "dateAndTime",
-			"dateAndTimeString" : "2026-12-12T10:47:38.175348-07:00"
+			"dateAndTimeString" : "2026-12-22T12:18:46.772515-07:00"
 		}
 	},
 	"pageType" : {
 		"__type" : "namedPage",
-		"title" : "Explore GT's demo of GtReleases"
+		"title" : "Reverse Chronological Notes"
 	},
 	"uid" : {
 		"__type" : "uuid",

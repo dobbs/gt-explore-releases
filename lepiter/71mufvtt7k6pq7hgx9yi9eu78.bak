@@ -64,7 +64,7 @@
 					"__type" : "time",
 					"time" : {
 						"__type" : "dateAndTime",
-						"dateAndTimeString" : "2026-12-15T13:49:08.215233-07:00"
+						"dateAndTimeString" : "2026-12-15T13:49:35.407602-07:00"
 					}
 				},
 				"uid" : {
@@ -74,7 +74,7 @@
 				"paragraphStyle" : {
 					"__type" : "textStyle"
 				},
-				"string" : "**Sun Dec 13 ** I gave a brief demo of GT to show what I meant by  \"programming from the inside\"\n\nI reconstructed the ZnLineTooLong error in the following snippet as a live demo to share with friends in the federated wiki community. At each small mistake or bug or change along the way let me show how I could inspect partial results to more quickly correct my understanding of how to reproduce the error.  So there was a series of syntax or conceptual errors while I was trying to get to the specific error message I wanted to share. Although it was not my primary target, even that brief journey proved the utility of an environment with lots of cognitive systems affordances. If I were to do it again, I might be a bit more deliberate about describing exactly how the environment supports my cognition.\n\nOnce I had tripped through a few irritations to reproduce the error, I was finally able to demo what I had intended to show from the outset... how the debugger lets me rummage and inspect objects in the call stack to better understand the error.\n\nWith the benefit of hindsight, this impromptu demonstration makes a nice and concrete example of how GT has taken the experience of using inspectors in the smalltalk debugger and elevated that to the entire ecosystem. The ability to explore and poke and discover this specific context is powerful."
+				"string" : "**Sun Dec 13 ** I gave a brief demo of GT to show what I meant by  \"programming from the inside\"\n\nI reconstructed the ZnLineTooLong error in the following snippet as a live demo to share with friends in the federated wiki community. Each small mistake or bug or change along the way let me show how I could inspect partial results to more quickly correct my understanding of how to reproduce the error.  So there was a series of syntax or conceptual errors while I was trying to get to the specific error message I wanted to share. Although it was not my primary target, even that brief journey proved the utility of an environment with lots of cognitive systems affordances. If I were to do it again, I might be a bit more deliberate about describing exactly how the environment supports my cognition.\n\nOnce I had tripped through a few irritations to reproduce the error, I was finally able to demo what I had intended to show from the outset... how the debugger lets me rummage and inspect objects in the call stack to better understand the error.\n\nWith the benefit of hindsight, this impromptu demonstration makes a nice and concrete example of how GT has taken the experience of using inspectors in the smalltalk debugger and elevated that to the entire ecosystem. The ability to explore and poke and discover this specific context is powerful."
 			},
 			{
 				"__type" : "textSnippet",
