@@ -29,7 +29,7 @@
 					"__type" : "time",
 					"time" : {
 						"__type" : "dateAndTime",
-						"dateAndTimeString" : "2026-12-23T09:55:34.972772-07:00"
+						"dateAndTimeString" : "2026-12-23T10:50:03.182211-07:00"
 					}
 				},
 				"uid" : {
@@ -39,7 +39,7 @@
 				"paragraphStyle" : {
 					"__type" : "textStyle"
 				},
-				"string" : "**Unchartered Outcome Wed Dec 23** @ 9:30am\nI've discoverd a fix for {{gtMethod:GhAsset>>#gtDownloadFor:}}. Using {{gtClass:GtExternalProcessBuilder}} to unzip the archive into our releases location results in an application I can run that also runs without "
+				"string" : "**Unchartered Outcome Wed Dec 23** @ 9:30am\nI've discoverd a fix for {{gtMethod:GhAsset>>#gtDownloadFor:}}. Using {{gtClass:GtExternalProcessBuilder}} to unzip the archive into our releases location results in an application I can run that also runs without triggering the MacOS security feature called App Translocation or Gatekeeper path randomisation.\n\nHaving control over the path that appears when the application is running will enable me to monitor `ps` to see which version is"
 			},
 			{
 				"__type" : "textSnippet",
