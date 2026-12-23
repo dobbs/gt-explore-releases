@@ -27,6 +27,6 @@ ExploreReleasesExamples >> latestAssets [
 
 { #category : 'accessing' }
 ExploreReleasesExamples >> latestDownloadForAppleSilicon [
-	^ self latestAssets
-		select: [ :its | (its name includesSubstring: 'MacOS-aarch64') & (its name endsWith: '.zip') ]
+	^ (self latestAssets
+		select: [ :its | (its name includesSubstring: 'MacOS-aarch64') & (its name endsWith: '.zip') ]) first
 ]

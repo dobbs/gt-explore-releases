@@ -8,6 +8,217 @@
 				"__type" : "textSnippet",
 				"children" : {
 					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-23T09:26:53.043993-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-23T09:57:23.982804-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "Er9OEcg4SSuwx3tp4BCbzg=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "**Unchartered Outcome Wed Dec 23** @ 9:30am\nI've discoverd a fix for {{gtMethod:GhAsset>>#gtDownloadFor:}}. Using {{gtClass:GtExternalProcessBuilder}} to unzip the archive into our releases location results in an application I can run that also runs without triggering the MacOS security feature called App Translocation or Gatekeeper path randomisation."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-22T13:00:37.470131-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-22T13:06:31.217937-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "UXpLobpxTqi+/bhkDliOeg=="
+							},
+							"code" : "\t| downloads releases |\r\tdownloads := FileLocator home / 'workspace/gt/downloads'.\r\treleases := FileLocator home / 'workspace/gt/releases'.\rfalse\r ifTrue: [ (ZipArchive new\r\t\t\t\t\t\t  readFrom: zipLocation) extractAllTo: releaseLocation ].\r{downloads.releases}"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-23T09:42:02.261196-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-23T09:43:04.350169-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "87My3xylSoW0GC5iLy5wkA=="
+							},
+							"code" : "|zipLocation|\rzipLocation := FileLocator\thome / 'workspace/gt/downloads/GlamorousToolkit-MacOS-aarch64-v1.1.778.zip'.\r(GtExternalProcessBuilder new\r\tcommand: 'shasum';\r\targs: {'-a' . '256' . zipLocation fullName};\r\toutput) stdoutString."
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-22T13:19:16.400032-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-22T13:19:32.506667-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "Pvk/jyOqR0m3/lq/qN/Lxw=="
+							},
+							"code" : "ExploreReleasesExamples\tnew\tlatestDownloadForAppleSilicon"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-22T16:18:06.734044-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-23T09:34:46.303318-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "/EzuWUTKQ6W0XqK+ZrG3xw=="
+							},
+							"code" : "LibC resultOfCommand: 'ps aux | perl -lane \"m{GlamorousToolkit$} && !m{perl} && print pop(@F)\"'\r\r"
+						}
+					]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-22T12:56:40.089555-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-22T16:07:58.947291-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "1HenOBgEQfuv8S/8Cu5SjQ=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "**Outcome Tue Dec 22**\nFirst attempt didn't seem to work. I got the extra step of moving the folder into place but the resulting `GlamorousToolkit.app` could not be opened.\n\n**Charter Tue Dec 22** @ 1pm\nTarget: {{gtMethod:GhAsset>>#gtDownloadFor:}}.\nResouces: 1hr timebox.\nInformation: change ZipArchive to expand to a temporary location and move the result into the releaseLocation and test if that fixes the path visible in `ps aux`."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
 					"items" : [
 						{
 							"__type" : "pharoSnippet",

@@ -39,7 +39,7 @@ GhAsset >> gtDownloadFor: anAction [
 				icon: BrGlamorousVectorIcons savetodisk;
 				tooltip: 'Download';
 				action: [ :aButton | 
-					| verify |
+					| verify checksum |
 					zipLocation exists
 						ifFalse: [ ZnClient new
 								maximumLineLength: 8192;
@@ -47,14 +47,20 @@ GhAsset >> gtDownloadFor: anAction [
 								downloadTo: downloads ].
 					verify := (GtExternalProcessBuilder new
 							command: 'shasum';
-							args: (#('-a' '256') asOrderedCollection
-									addLast: zipLocation pathString;
-									yourself);
+							args: {'-a' . '256' . zipLocation fullName};
 							output) stdoutString.
-					(verify includesSubstring: (self digest substrings: #($:)) last)
-						ifTrue: [ (ZipArchive new
-						  readFrom: zipLocation) extractAllTo: releaseLocation ].
-					aButton phlow	spawnObject: releaseLocation
+					checksum := (self digest substrings: #($:)) last.
+					(verify includesSubstring: checksum)
+						ifTrue: [
+						  "An earlier revision used ZipArchive here instead of an external process.
+						   MacOS refused to run that application. Not sure why that approach fails
+						   but this approach works."
+							(GtExternalProcessBuilder new
+								command: 'unzip';
+								args: {zipLocation fullName . '-d' . releaseLocation fullName };
+								output) stdoutString.
+							aButton phlow spawnObject: releaseLocation
+						]
 				]
 		]
 ]
