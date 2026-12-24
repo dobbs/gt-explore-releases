@@ -14,15 +14,8 @@ ExploreReleasesExamples >> availableReleases [
 ]
 
 { #category : 'accessing' }
-ExploreReleasesExamples >> installationsFor: aLocation [
-	^ ErInstallations	 for: aLocation
-]
-
-{ #category : 'accessing' }
 ExploreReleasesExamples >> installedReleases [
-	^ (self installationsFor: FileLocator	home / 'workspace' / 'gt')
-		releases
-
+	^ ErInstallations for: FileLocator home / 'workspace' / 'gt'
 ]
 
 { #category : 'accessing' }
