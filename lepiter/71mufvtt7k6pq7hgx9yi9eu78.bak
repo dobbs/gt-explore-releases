@@ -34,7 +34,7 @@
 								"__type" : "time",
 								"time" : {
 									"__type" : "dateAndTime",
-									"dateAndTimeString" : "2026-12-23T18:09:55.520488-07:00"
+									"dateAndTimeString" : "2026-12-23T18:57:01.951737-07:00"
 								}
 							},
 							"uid" : {
@@ -44,7 +44,7 @@
 							"paragraphStyle" : {
 								"__type" : "textStyle"
 							},
-							"string" : "Look also at {{gtPage:Molding CSV data — modeling domain objects|db=2j9m7db2i4oz116bexd7wbdxo}}.\n"
+							"string" : "Look also at {{gtPage:Molding CSV data — modeling domain objects|db=2j9m7db2i4oz116bexd7wbdxo}}."
 						},
 						{
 							"__type" : "pharoSnippet",
@@ -105,14 +105,14 @@
 								"__type" : "time",
 								"time" : {
 									"__type" : "dateAndTime",
-									"dateAndTimeString" : "2026-12-23T18:23:46.764978-07:00"
+									"dateAndTimeString" : "2026-12-23T18:27:07.872484-07:00"
 								}
 							},
 							"uid" : {
 								"__type" : "uid",
 								"uidString" : "H5l51qBISUqqJwCAfKbOUw=="
 							},
-							"code" : "ExploreReleasesExamples\tnew\tinstallationLocationFor: (FileLocator\thome\t/ 'workspace/gt')"
+							"code" : "ExploreReleasesExamples\tnew\tinstallationsFor: (FileLocator\thome\t/ 'workspace/gt')"
 						}
 					]
 				},
@@ -135,7 +135,7 @@
 					"__type" : "time",
 					"time" : {
 						"__type" : "dateAndTime",
-						"dateAndTimeString" : "2026-12-23T18:07:56.545542-07:00"
+						"dateAndTimeString" : "2026-12-23T19:01:27.456777-07:00"
 					}
 				},
 				"uid" : {
@@ -145,7 +145,7 @@
 				"paragraphStyle" : {
 					"__type" : "textStyle"
 				},
-				"string" : "**Charter Wed Dec 23** @ 6pm\nTarget: {{gtMethod:ExploreReleasesExamples>>installedReleases}}.\nResources: 1h timbox\nInformation: discover a domain model for installed GT releases. Maybe also find a way to encapsulate the directories of interest."
+				"string" : "**Outcome Wed Dec 23** @ 7pm\nSuccessfully introduced a domain model to track installed releases. It's constructor lets me specify the folder where I'm downloading and unzipping available releases.\n\nNext step is to improve {{gtMethod:GhAsset>>#gtDownloadFor:}} to replace the hard-coded downloads and releases FileLocators. I think the installation behavior belongs in this new {{gtC\n\n**Charter Wed Dec 23** @ 6pm\nTarget: {{gtMethod:ExploreReleasesExamples>>installedReleases}}.\nResources: 1h timbox\nInformation: discover a domain model for installed GT releases. Maybe also find a way to encapsulate the directories of interest."
 			},
 			{
 				"__type" : "textSnippet",
