@@ -10,6 +10,78 @@
 					"__type" : "snippets",
 					"items" : [
 						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-23T19:33:54.568612-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-23T19:34:55.696714-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "RqAhUyA7TYeQ5444oOtAbg=="
+							},
+							"code" : "ExploreReleasesExamples\tnew\tinstallationsFor: (FileLocator\thome\t/ 'workspace/gt')"
+						}
+					]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-23T19:28:58.301976-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-23T20:28:00.537871-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "5dGl+KQHTYWlPhX/nT/t1Q=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "**Outcome Wed Dec 23** @ 8:30pm\nIntroduced {{gtClass:ErInstallation}} with a couple simple forwarded views. I don't understand how to get the tree view to offer expanders. But this is going in a direction I like.\n\n**Charter Wed Dec 23** @ 7:30pm\nTarget: {{gtClass:ErInstallations}}\nResources: 1h timebox\nInformation: add a view to show the installed releases. Consider a tree view to include the git projects from `pharo-local/iceberg`"
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [
+						{
 							"__type" : "textSnippet",
 							"children" : {
 								"__type" : "snippets",

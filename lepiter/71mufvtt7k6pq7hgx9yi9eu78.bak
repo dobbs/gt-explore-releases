@@ -10,6 +10,78 @@
 					"__type" : "snippets",
 					"items" : [
 						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-23T19:33:54.568612-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-23T19:34:55.696714-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "RqAhUyA7TYeQ5444oOtAbg=="
+							},
+							"code" : "ExploreReleasesExamples\tnew\tinstallationsFor: (FileLocator\thome\t/ 'workspace/gt')"
+						}
+					]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-23T19:28:58.301976-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-23T20:27:40.469054-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "5dGl+KQHTYWlPhX/nT/t1Q=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "**Outcome Wed Dec 23** @ 8:30pm\nIntroduced {{gtClass:ErInstallation}} with a couple simple forwarded views. I don't understand how to get the tree view to offer expanders. But\n\n**Charter Wed Dec 23** @ 7:30pm\nTarget: {{gtClass:ErInstallations}}\nResources: 1h timebox\nInformation: add a view to show the installed releases. Consider a tree view to include the git projects from `pharo-local/iceberg`"
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [
+						{
 							"__type" : "textSnippet",
 							"children" : {
 								"__type" : "snippets",
@@ -135,7 +207,7 @@
 					"__type" : "time",
 					"time" : {
 						"__type" : "dateAndTime",
-						"dateAndTimeString" : "2026-12-23T19:01:27.456777-07:00"
+						"dateAndTimeString" : "2026-12-23T19:01:48.602095-07:00"
 					}
 				},
 				"uid" : {
@@ -145,7 +217,7 @@
 				"paragraphStyle" : {
 					"__type" : "textStyle"
 				},
-				"string" : "**Outcome Wed Dec 23** @ 7pm\nSuccessfully introduced a domain model to track installed releases. It's constructor lets me specify the folder where I'm downloading and unzipping available releases.\n\nNext step is to improve {{gtMethod:GhAsset>>#gtDownloadFor:}} to replace the hard-coded downloads and releases FileLocators. I think the installation behavior belongs in this new {{gtC\n\n**Charter Wed Dec 23** @ 6pm\nTarget: {{gtMethod:ExploreReleasesExamples>>installedReleases}}.\nResources: 1h timbox\nInformation: discover a domain model for installed GT releases. Maybe also find a way to encapsulate the directories of interest."
+				"string" : "**Outcome Wed Dec 23** @ 7pm\nSuccessfully introduced a domain model to track installed releases. It's constructor lets me specify the folder where I'm downloading and unzipping available releases.\n\nNext step is to improve {{gtMethod:GhAsset>>#gtDownloadFor:}} to replace the hard-coded downloads and releases FileLocators. I think the installation behavior belongs in {{gtClass:ErInstallations}}.\n\n**Charter Wed Dec 23** @ 6pm\nTarget: {{gtMethod:ExploreReleasesExamples>>installedReleases}}.\nResources: 1h timbox\nInformation: discover a domain model for installed GT releases. Maybe also find a way to encapsulate the directories of interest."
 			},
 			{
 				"__type" : "textSnippet",

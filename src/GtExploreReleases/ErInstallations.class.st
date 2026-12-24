@@ -21,6 +21,15 @@ ErInstallations >> downloads [
 	^ self location / 'downloads'
 ]
 
+{ #category : 'views' }
+ErInstallations >> gtInstalledFor: aView [
+	<gtView>
+	^ aView forward
+		title: 'Installed';
+		object: [ self releases ];
+		view: #gtTreeFor:context:
+]
+
 { #category : 'accessing' }
 ErInstallations >> location [
 	^ location
@@ -33,6 +42,7 @@ ErInstallations >> location: aLocation [
 
 { #category : 'accessing' }
 ErInstallations >> releases [
-	^ (self location / 'releases') gtChildren reversed
-		reject: [ :file | (file basename at: 1) = $.]
+	^ ((self location / 'releases') gtChildren reversed
+		reject: [ :file | (file basename at: 1) = $.])
+		collect: [ :file | ErInstallation for: file ]
 ]
