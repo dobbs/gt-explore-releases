@@ -14,10 +14,15 @@ ExploreReleasesExamples >> availableReleases [
 ]
 
 { #category : 'accessing' }
+ExploreReleasesExamples >> installationsFor: aLocation [
+	^ ErInstallations	 for: aLocation
+]
+
+{ #category : 'accessing' }
 ExploreReleasesExamples >> installedReleases [
-	^ (FileLocator	home / 'workspace' / 'gt' / 'releases') asFileReference
-				gtChildren reversed
-					reject: [:filename | (filename basename at: 1) = $.]
+	^ (self installationsFor: FileLocator	home / 'workspace' / 'gt')
+		releases
+
 ]
 
 { #category : 'accessing' }
