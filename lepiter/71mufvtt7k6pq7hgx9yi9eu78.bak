@@ -8,6 +8,43 @@
 				"__type" : "textSnippet",
 				"children" : {
 					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-24T10:04:20.960816-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-24T10:13:01.060234-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "gWrB3YlLSSOWMCPR0smIuQ=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "**Unchartered Outcome Thu Dec 24** @ 10am\nUpdated {{gtMethod:ErInstallation>>repos }} to wrap each location with a {{gtClass:PureGitRepository}}.  Also found how to delegate the Tree view to {{gtClass:FileLocator}}. Lastly, I have overriden {{gtMethod:PureGitRepository>>#printOn:}} to show only the last two segmetns of the path"
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
 					"items" : [
 						{
 							"__type" : "pharoSnippet",
@@ -64,7 +101,7 @@
 					"__type" : "time",
 					"time" : {
 						"__type" : "dateAndTime",
-						"dateAndTimeString" : "2026-12-23T20:27:40.469054-07:00"
+						"dateAndTimeString" : "2026-12-23T20:28:00.537871-07:00"
 					}
 				},
 				"uid" : {
@@ -74,7 +111,7 @@
 				"paragraphStyle" : {
 					"__type" : "textStyle"
 				},
-				"string" : "**Outcome Wed Dec 23** @ 8:30pm\nIntroduced {{gtClass:ErInstallation}} with a couple simple forwarded views. I don't understand how to get the tree view to offer expanders. But\n\n**Charter Wed Dec 23** @ 7:30pm\nTarget: {{gtClass:ErInstallations}}\nResources: 1h timebox\nInformation: add a view to show the installed releases. Consider a tree view to include the git projects from `pharo-local/iceberg`"
+				"string" : "**Outcome Wed Dec 23** @ 8:30pm\nIntroduced {{gtClass:ErInstallation}} with a couple simple forwarded views. I don't understand how to get the tree view to offer expanders. But this is going in a direction I like.\n\n**Charter Wed Dec 23** @ 7:30pm\nTarget: {{gtClass:ErInstallations}}\nResources: 1h timebox\nInformation: add a view to show the installed releases. Consider a tree view to include the git projects from `pharo-local/iceberg`"
 			},
 			{
 				"__type" : "textSnippet",

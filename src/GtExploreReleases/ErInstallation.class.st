@@ -16,7 +16,7 @@ ErInstallation class >> for: aLocation [
 		yourself
 ]
 
-{ #category : 'as yet unclassified' }
+{ #category : 'views' }
 ErInstallation >> gtReposFor: aView [
 	<gtView>
 	^ aView forward
@@ -26,14 +26,14 @@ ErInstallation >> gtReposFor: aView [
 		view: #gtTreeFor:context:
 ]
 
-{ #category : 'as yet unclassified' }
+{ #category : 'views' }
 ErInstallation >> gtTreeFor: aView [
 	<gtView>
 	^ aView forward
 		title: 'Tree';
 		priority: 10;
-		object: [ self location	gtChildren ];
-		view: #gtTreeFor:context:
+		object: [ self location ];
+		view: #gtTreeFor:
 ]
 
 { #category : 'accessing' }
@@ -53,6 +53,7 @@ ErInstallation >> printOn: aStream [
 
 { #category : 'accessing' }
 ErInstallation >> repos [
-	^ (self location / 'pharo-local/iceberg')
-		gtChildren	flatCollect: [:organization | organization gtChildren]
+	^ ((self location / 'pharo-local/iceberg')
+		gtChildren	flatCollect: [:organization | organization gtChildren])
+		collect: [:aLocation | PureGitRepository on: aLocation]
 ]

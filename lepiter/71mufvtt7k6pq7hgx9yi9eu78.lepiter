@@ -8,6 +8,43 @@
 				"__type" : "textSnippet",
 				"children" : {
 					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-24T10:04:20.960816-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-24T10:13:05.738645-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "gWrB3YlLSSOWMCPR0smIuQ=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "**Unchartered Outcome Thu Dec 24** @ 10am\nUpdated {{gtMethod:ErInstallation>>repos }} to wrap each location with a {{gtClass:PureGitRepository}}.  Also found how to delegate the Tree view to {{gtClass:FileLocator}}. Lastly, I have overriden {{gtMethod:PureGitRepository>>#printOn:}} to show only the last two segmetns of the path."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
 					"items" : [
 						{
 							"__type" : "pharoSnippet",
