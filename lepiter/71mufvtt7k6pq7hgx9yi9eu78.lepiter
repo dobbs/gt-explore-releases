@@ -8,6 +8,257 @@
 				"__type" : "textSnippet",
 				"children" : {
 					"__type" : "snippets",
+					"items" : [
+						{
+							"__type" : "textSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-25T10:00:06.97635-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-25T10:01:14.562639-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "+rzYEY81TtmtW30D3v+s5w=="
+							},
+							"paragraphStyle" : {
+								"__type" : "textStyle"
+							},
+							"string" : "While I was stepping through that test case, I gradually built the following snippet in a different page. I tried many different approaches before landing here. Running the `search:` first, and then returning the matcher finally gave me an inspector that showed the captured subexpressions."
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-25T09:53:42.939809-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-25T09:57:44.427279-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "ugatQxrXR7y6yzUrLSHVDg=="
+							},
+							"code" : "|matcher|\rmatcher := RxMatcher\tfor: (RxParser\tsafelyParse: '(a)b(c)').\rmatcher\tsearch: 'abc'.\rmatcher"
+						},
+						{
+							"__type" : "textSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-25T10:01:41.599251-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-25T10:03:00.551663-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "i6NTYtlbScGfiXvWydyX/w=="
+							},
+							"paragraphStyle" : {
+								"__type" : "textStyle"
+							},
+							"string" : "Once I understood that much, I was able to reduce the example to the following example which leans on my recent learning about the idiom of using semi-colon in expressions to create fluent APIs."
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-25T09:52:22.467736-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-25T09:52:31.078915-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "oUfPzKAySia4rnf1e+XFTQ=="
+							},
+							"code" : "'(oo)ba' asRegex search: 'foobar';\r\tsubexpression: 2"
+						},
+						{
+							"__type" : "textSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-25T10:03:55.630063-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-25T10:05:13.051716-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "kU2SafWgQ0yz8AUOH3Uh9g=="
+							},
+							"paragraphStyle" : {
+								"__type" : "textStyle"
+							},
+							"string" : "This finally unlocked my next step for inspecting the running GT applications:"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-25T10:05:15.858002-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-25T10:05:36.297932-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "hcKou6tFSxeeEAPf215UlQ=="
+							},
+							"code" : "((LibC resultOfCommand: 'ps aux') lines)\r\tselect: [:line | line includesSubstring: 'GlamorousToolkit.app' ]\r\tthenCollect: [:line | \r  \t'/([^/]+)/GlamorousToolkit.app/' asRegex\tsearch: line; subexpression: 2\r\t]"
+						}
+					]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-25T09:32:46.791783-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-25T10:00:04.047257-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "o7Mmh4lAQTarQGUTU727DA=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "**Unchartered Outcome Fri Dec 25** @ 9:30am\nIt took me a surprisingly long time to figure out how to use the Regular Expressions API. Let's see if I can reconstruct what finally unlocked the discovery I needed.\n\nI went looking for the test cases specifically for an example that captures subexpressions. I found this one: {{gtMethod:RxMatcherTest>>#testHenry084}}.\nBut reading those test cases didn't reveal the API. I had to dig into scaffolding methods:\n  {{gtMethod:RxMatcherTest>>#runRegex:}}\n  {{gtMethod:RxMatcherTest>>#runMatcher:with:expect:withSubexpressions:}}\t\nI don't understand why, but the Debug Unit Test button didn't open a debugger for the test case. I was able to use the Extract to Playground button. See [[RxMatcherTest>>#testHenry084 Playground]]. I was able to run the debugger from the second snippet on that page. Then carefully stepping through the execution of that test I started to build a mental model of the objects."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
 					"items" : [ ]
 				},
 				"createEmail" : {
@@ -425,7 +676,7 @@
 								"__type" : "time",
 								"time" : {
 									"__type" : "dateAndTime",
-									"dateAndTimeString" : "2026-12-23T09:34:46.303318-07:00"
+									"dateAndTimeString" : "2026-12-25T10:11:18.689764-07:00"
 								}
 							},
 							"uid" : {
