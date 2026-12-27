@@ -176,6 +176,40 @@
 					"uidString" : "rU/tfJ1bQX6+5xMWH+q4Rw=="
 				},
 				"code" : "ExploreReleasesExamples\tnew\tinstalledReleases"
+			},
+			{
+				"__type" : "pharoSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-27T10:54:38.80677-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-27T10:54:45.774944-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "3HYGrLzTRpesGIYzx1+u+Q=="
+				},
+				"code" : "ExploreReleasesExamples\tnew\trunningReleases"
 			}
 		]
 	},

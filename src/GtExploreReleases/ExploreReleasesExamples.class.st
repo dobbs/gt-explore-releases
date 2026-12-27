@@ -8,6 +8,8 @@ Class {
 
 { #category : 'accessing' }
 ExploreReleasesExamples >> availableReleases [
+	<gtExample>
+	<noTest>
 	|json|
 	json := ZnClient new get: 'https://api.github.com/repos/feenkcom/gtoolkit/releases'.
 	^ GhReleases new rawData: (STONJSON fromString: json).
@@ -15,16 +17,33 @@ ExploreReleasesExamples >> availableReleases [
 
 { #category : 'accessing' }
 ExploreReleasesExamples >> installedReleases [
+	<gtExample>
+	<noTest>
 	^ ErInstallations for: FileLocator home / 'workspace' / 'gt'
 ]
 
 { #category : 'accessing' }
 ExploreReleasesExamples >> latestAssets [
+	<gtExample>
+	<noTest>
 	^ self availableReleases first assets
 ]
 
 { #category : 'accessing' }
 ExploreReleasesExamples >> latestDownloadForAppleSilicon [
+	<gtExample>
+	<noTest>
 	^ (self latestAssets
 		select: [ :its | (its name includesSubstring: 'MacOS-aarch64') & (its name endsWith: '.zip') ]) first
+]
+
+{ #category : 'as yet unclassified' }
+ExploreReleasesExamples >> runningReleases [
+	<gtExample>
+	<noTest>
+	^ ((LibC resultOfCommand: 'ps aux') lines)
+		select: [:line | line includesSubstring: 'GlamorousToolkit.app' ]
+		thenCollect: [:line | 
+	  	'/([^/]+)/GlamorousToolkit.app/' asRegex	search: line; subexpression: 2
+		]
 ]
