@@ -37,7 +37,7 @@ ExploreReleasesExamples >> latestDownloadForAppleSilicon [
 		select: [ :its | (its name includesSubstring: 'MacOS-aarch64') & (its name endsWith: '.zip') ]) first
 ]
 
-{ #category : 'as yet unclassified' }
+{ #category : 'accessing' }
 ExploreReleasesExamples >> runningReleases [
 	<gtExample>
 	<noTest>

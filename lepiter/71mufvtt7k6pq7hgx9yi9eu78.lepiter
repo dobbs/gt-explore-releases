@@ -18,6 +18,43 @@
 					"__type" : "time",
 					"time" : {
 						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-27T18:23:55.771989-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-28T13:25:22.636639-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "iUratldLQRWbntYUmAEx0g=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "**Mon Dec 28** @1:30pm What loose ends do I remember?\n\nQuestion: when should I choose between these two options for running external commands?\n{{gtMethod:LibC>>#resultOfCommand:}} \n {{gtMethod:GtExternalProcessBuilder>>#command:}}\n \nQuestion: how do I construct a tree that can be usefully inspected, including the triangle expanders for browsing decendents in the tree?\n e.g. {{gtMethod:ErInstallation>>#gtTreeFor:}}\n \nQuestion: where can I find good examples of {{gtPragma:gtAction}} that change behavior depending on the state of the object being inspected. The action I created does not update after it's been activated. I assume I need to create an event handler or a monitor or similar methods. If I manually refresh the pane I see the expected change in behavior, but that depends on my mental model of the state of the UI rather that being adaptive to the context.\n e.g.  {{gtMethod:GhAsset>>#gtDownloadFor:}}\n \nQuestion: what distinguishes these two? \n{{gtMethod:ErInstallation>>#gtReposFor:}} forwards to {{gtMethod:AbstractFileReference>>#gtTreeFor:}}\n{{gtMethod:ErInstallation>>#gtTreeFor:}} forwards to {{gtMethod:AbstractFileReference>>#gtTreeFor:}}\n\nQuestion: this implementation I chose breaks with a pattern in the other subclasses of GhObject. I think I prefer to make fewer HTTP requests to GitHub, especially when they have provided almost all the details I need in the JSON payload for a parent object:\n{{gtMethod:GhRelease>>#assets}}\nThe pattern I see elsewhere for showing a collection of child objects lean on this method {{gtMethod:GhEntity>>#createFrom:with:onError:}} which sends a new HTTP request for the children.\n e.g. {{gtMethod:GhOrganization>>#events}}\n\nCleanup: can I use a forwarded view to replace {{gtMethod:GhRelease>>#gtAssetsFor:}}?\n\nCleanup: create or remove {{gtMethod:GhRelease>>#gtInstalledFor:}}\nCurrent implementation is commented out. Not sure I remember what exactly I was going to put there.\n\nCleanup: remove these views and methods but find a way to use fileOut and fileIn to protect the reflections in [[Reverse Chronological Notes]]:\n• {{gtMethod:GhReleases>>#gtInstalledFor:}}\n• {{gtMethod:GhReleases>>#gtReleasesFor:}}\n• {{gtMethod:GhRelease>>#isInstalled}}\nSee fileIn examples in {{gtPage:Molding CSV data — modeling other entities|db=2j9m7db2i4oz116bexd7wbdxo}}.\n"
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
 						"dateAndTimeString" : "2026-12-27T17:50:00.904619-07:00"
 					}
 				},
@@ -476,40 +513,6 @@
 								"uidString" : "z0mOdJlVSuehB5gaYJ2kCg=="
 							},
 							"code" : "ExploreReleasesExamples\tnew\tinstalledReleases"
-						},
-						{
-							"__type" : "pharoSnippet",
-							"children" : {
-								"__type" : "snippets",
-								"items" : [ ]
-							},
-							"createEmail" : {
-								"__type" : "email",
-								"emailString" : "<unknown>"
-							},
-							"createTime" : {
-								"__type" : "time",
-								"time" : {
-									"__type" : "dateAndTime",
-									"dateAndTimeString" : "2026-12-23T18:21:28.225982-07:00"
-								}
-							},
-							"editEmail" : {
-								"__type" : "email",
-								"emailString" : "<unknown>"
-							},
-							"editTime" : {
-								"__type" : "time",
-								"time" : {
-									"__type" : "dateAndTime",
-									"dateAndTimeString" : "2026-12-23T18:27:07.872484-07:00"
-								}
-							},
-							"uid" : {
-								"__type" : "uid",
-								"uidString" : "H5l51qBISUqqJwCAfKbOUw=="
-							},
-							"code" : "ExploreReleasesExamples\tnew\tinstallationsFor: (FileLocator\thome\t/ 'workspace/gt')"
 						}
 					]
 				},
