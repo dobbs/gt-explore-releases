@@ -8,6 +8,43 @@
 				"__type" : "textSnippet",
 				"children" : {
 					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-27T17:50:00.904619-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-27T18:02:37.441529-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "9vMb1gqeRx6RSGrZgXKKag=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "Am I done yet?\n\n**Reflection Sat Dec 26** @ 2pm\nI thought I was going to create an object with the name Analyzer that would compare what I have installed with what's available on GitHub. Where I have ended up is more like two different domain models and snippets in the direction of a third. One is built on the  GitHub REST APIs for releases and assets. The other is more about the filesystem. Those divisions make a certain amount of sense. The snippet could grow up to be a domain model of the running glamorous toolkit instances. \n\nI'm definitely loosing interest in refining those tools. There are a number of loose ends and unpolished interactions in the tools I've built. I could ennumerate those. They are opportunities for learning other corners of GT more deeply.\n\nMy primary goal in charging down this road was to learn aspects of moldable development. I think that is well accomplished. And I feel motivated to continue.\n\nA secondary goal was to get a better sense of control over where and when I save my work. What progress do I loose when I quit the VM without saving? What happens when I do some git operations outside of the GT image, in the filesystem with my other tools (bash, git, Emacs & magit)? How does it look inside the GT image's model of the git repo is changed by tools outside the GT image? What happens when I'm working on different code in different versions of GT? For example, I spent a fair bit of time with {{gtPage:Explore GToolkit Launcher|db=587nebssptbm0esk6xbef6rjw}} within v1.1.515 where I have that code installed. And I spent a fair bit of time with this page in v1.1.712. Occasionally, I found myself editing content in my default lepiter knowledge base from both of those versions.\n\nThe secondary goal has all taken a lot longer than I had hoped. I entered the journey with higher expectations about how fast I would be able to move in this environment and how fast I would be able to pick up the local idioms. I'm glad to have included some datetimes in my journal. There is an opportunity to do a bit of analysis over the goals described in charters and the outcomes realized.\n\nAn unplanned goal emerged from my choice to be a bit disciplined about using exploratory charters and explicit timeboxes to breakdown the work rather than planning things ahead of time.\n\nI'm also pleased to have been paying attention to what I was learning along the way. There were many side quests. Some of those are well noted here and some less so."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
 					"items" : [
 						{
 							"__type" : "textSnippet",
