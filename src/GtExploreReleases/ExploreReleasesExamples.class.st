@@ -16,6 +16,11 @@ ExploreReleasesExamples >> availableReleases [
 ]
 
 { #category : 'accessing' }
+ExploreReleasesExamples >> fileOutsFolder [
+	^ (FileLocator	localDirectory / 'iceberg/dobbs/gt-explore-releases/file-outs') ensureCreateDirectory
+]
+
+{ #category : 'accessing' }
 ExploreReleasesExamples >> installedReleases [
 	<gtExample>
 	<noTest>

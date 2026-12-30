@@ -8,6 +8,282 @@
 				"__type" : "textSnippet",
 				"children" : {
 					"__type" : "snippets",
+					"items" : [
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-30T15:18:01.251525-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-30T15:18:08.324634-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "Jaz/n0flRpipAGhSXF9RdQ=="
+							},
+							"code" : "Smalltalk\tpackageOrganizer"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-30T15:14:19.409316-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-30T15:15:05.108562-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "U/E3LCDcRdCh1+qwJ2BwRg=="
+							},
+							"code" : "ExploreReleasesExamples\tnew\tfileIn1GhReleases"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-30T15:36:14.87305-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-30T15:51:26.670505-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "CSWUrSrHQ/OruR0BmAbICw=="
+							},
+							"code" : "\"figure out how to archive the current code to disk and figure out a naming convention.\"\r|file|\r(GhReleases\t>> #gtInstalledFor:) fileOut.\rfile := FileLocator\timageDirectory\t/\t'GhReleases-gtInstalledFor...st'.\rfile moveTo: ((ExploreReleasesExamples new fileOutsFolder / 'archived-2026-12') ensureCreateDirectory)"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-30T15:40:55.117299-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-30T15:41:03.07122-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "UTFrDU+wReuTpk8Giu/3yg=="
+							},
+							"code" : "ExploreReleasesExamples\tnew\tfileOutsFolder"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-30T15:57:32.402013-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-30T15:58:43.253921-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "WrYOf355Q7CEISTjNG/8/g=="
+							},
+							"code" : "(GhReleases\t>> #gtInstalledFor:) removeFromSystem"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-30T15:58:57.237689-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-30T15:59:06.424139-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "CnuwkziPSZmMeKd/eYHBBA=="
+							},
+							"code" : "ExploreReleasesExamples\tnew\tavailableReleases"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-30T15:59:43.468865-07:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-30T16:00:22.787731-07:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "KffjwFnWRZOOly29zxrjKw=="
+							},
+							"code" : "(ExploreReleasesExamples new fileOutsFolder / 'archived-2026-12/GhReleases-gtInstalledFor...st') fileIn"
+						}
+					]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-30T15:08:30.98862-07:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-30T16:08:03.29673-07:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "qYPzyuVuT26XVgFwqIlcEA=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "**Outcome Wed Dec 30** @ 4pm\nI successfully got all of these details sorted:\n1. called fileOut on one of the extension methods\n2. moved the exported .st file to a new folder in the git repo\n3. removed the method from the image programmatically\n4. called fileIn from the archive folder to restore the method\nNext steps would be to archive all the methods I will be removing and creating a method to restore them from the archives. Once I have some of that machinery figured out, I can review my notes below and decide where to insert some fileIn examples to k\n\n**Charter Wed Dec 30** @ 3:15pm\nTarget: remove these views and methods but find a way to use fileOut and fileIn to protect the reflections in [[Reverse Chronological Notes]]:\n• {{gtMethod:GhReleases>>#gtInstalledFor:}}\n• {{gtMethod:GhReleases>>#gtReleasesFor:}}\n• {{gtMethod:GhRelease>>#isInstalled}}\nResources: 45m timebox\nSee fileIn examples in {{gtPage:Molding CSV data — modeling other entities|db=2j9m7db2i4oz116bexd7wbdxo}}.\nInformation: the goal here is to consolidate some learning into cleaner objects. In particular, these views have a hard coded path to the installations folder, and entangle the two concerns of available releases and installed versions. I do want to synthesize a view that includes both concerns, but let's clean up this part that feels messy first."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
 					"items" : [ ]
 				},
 				"createEmail" : {
@@ -29,7 +305,7 @@
 					"__type" : "time",
 					"time" : {
 						"__type" : "dateAndTime",
-						"dateAndTimeString" : "2026-12-28T13:25:15.051483-07:00"
+						"dateAndTimeString" : "2026-12-28T13:25:22.636639-07:00"
 					}
 				},
 				"uid" : {
@@ -39,7 +315,7 @@
 				"paragraphStyle" : {
 					"__type" : "textStyle"
 				},
-				"string" : "**Mon Dec 28** What loose ends do I remember?\n\nQuestion: when should I choose between these two options for running external commands?\n{{gtMethod:LibC>>#resultOfCommand:}} \n {{gtMethod:GtExternalProcessBuilder>>#command:}}\n \nQuestion: how do I construct a tree that can be usefully inspected, including the triangle expanders for browsing decendents in the tree?\n e.g. {{gtMethod:ErInstallation>>#gtTreeFor:}}\n \nQuestion: where can I find good examples of {{gtPragma:gtAction}} that change behavior depending on the state of the object being inspected. The action I created does not update after it's been activated. I assume I need to create an event handler or a monitor or similar methods. If I manually refresh the pane I see the expected change in behavior, but that depends on my mental model of the state of the UI rather that being adaptive to the context.\n e.g.  {{gtMethod:GhAsset>>#gtDownloadFor:}}\n \nQuestion: what distinguishes these two? \n{{gtMethod:ErInstallation>>#gtReposFor:}} forwards to {{gtMethod:AbstractFileReference>>#gtTreeFor:}}\n{{gtMethod:ErInstallation>>#gtTreeFor:}} forwards to {{gtMethod:AbstractFileReference>>#gtTreeFor:}}\n\nQuestion: this implementation I chose breaks with a pattern in the other subclasses of GhObject. I think I prefer to make fewer HTTP requests to GitHub, especially when they have provided almost all the details I need in the JSON payload for a parent object:\n{{gtMethod:GhRelease>>#assets}}\nThe pattern I see elsewhere for showing a collection of child objects lean on this method {{gtMethod:GhEntity>>#createFrom:with:onError:}} which sends a new HTTP request for the children.\n e.g. {{gtMethod:GhOrganization>>#events}}\n\nCleanup: can I use a forwarded view to replace {{gtMethod:GhRelease>>#gtAssetsFor:}}?\n\nCleanup: create or remove {{gtMethod:GhRelease>>#gtInstalledFor:}}\nCurrent implementation is commented out. Not sure I remember what exactly I was going to put there.\n\nCleanup: remove these views and methods but find a way to use fileOut and fileIn to protect the reflections in [[Reverse Chronological Notes]]:\n• {{gtMethod:GhReleases>>#gtInstalledFor:}}\n• {{gtMethod:GhReleases>>#gtReleasesFor:}}\n• {{gtMethod:GhRelease>>#isInstalled}}\nSee fileIn examples in {{gtPage:Molding CSV data — modeling other entities|db=2j9m7db2i4oz116bexd7wbdxo}}.\n"
+				"string" : "**Mon Dec 28** @1:30pm What loose ends do I remember?\n\nQuestion: when should I choose between these two options for running external commands?\n{{gtMethod:LibC>>#resultOfCommand:}} \n {{gtMethod:GtExternalProcessBuilder>>#command:}}\n \nQuestion: how do I construct a tree that can be usefully inspected, including the triangle expanders for browsing decendents in the tree?\n e.g. {{gtMethod:ErInstallation>>#gtTreeFor:}}\n \nQuestion: where can I find good examples of {{gtPragma:gtAction}} that change behavior depending on the state of the object being inspected. The action I created does not update after it's been activated. I assume I need to create an event handler or a monitor or similar methods. If I manually refresh the pane I see the expected change in behavior, but that depends on my mental model of the state of the UI rather that being adaptive to the context.\n e.g.  {{gtMethod:GhAsset>>#gtDownloadFor:}}\n \nQuestion: what distinguishes these two? \n{{gtMethod:ErInstallation>>#gtReposFor:}} forwards to {{gtMethod:AbstractFileReference>>#gtTreeFor:}}\n{{gtMethod:ErInstallation>>#gtTreeFor:}} forwards to {{gtMethod:AbstractFileReference>>#gtTreeFor:}}\n\nQuestion: this implementation I chose breaks with a pattern in the other subclasses of GhObject. I think I prefer to make fewer HTTP requests to GitHub, especially when they have provided almost all the details I need in the JSON payload for a parent object:\n{{gtMethod:GhRelease>>#assets}}\nThe pattern I see elsewhere for showing a collection of child objects lean on this method {{gtMethod:GhEntity>>#createFrom:with:onError:}} which sends a new HTTP request for the children.\n e.g. {{gtMethod:GhOrganization>>#events}}\n\nCleanup: can I use a forwarded view to replace {{gtMethod:GhRelease>>#gtAssetsFor:}}?\n\nCleanup: create or remove {{gtMethod:GhRelease>>#gtInstalledFor:}}\nCurrent implementation is commented out. Not sure I remember what exactly I was going to put there.\n\nCleanup: remove these views and methods but find a way to use fileOut and fileIn to protect the reflections in [[Reverse Chronological Notes]]:\n• {{gtMethod:GhReleases>>#gtInstalledFor:}}\n• {{gtMethod:GhReleases>>#gtReleasesFor:}}\n• {{gtMethod:GhRelease>>#isInstalled}}\nSee fileIn examples in {{gtPage:Molding CSV data — modeling other entities|db=2j9m7db2i4oz116bexd7wbdxo}}.\n"
 			},
 			{
 				"__type" : "textSnippet",
